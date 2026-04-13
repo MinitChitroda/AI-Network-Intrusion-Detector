@@ -81,15 +81,7 @@ The model attempts to classify traffic into the following categories:
 
 Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
 
-## License
 
-This project is licensed under the MIT License. See the LICENSE file for details.
-
-## Acknowledgements
-
-This Network Intrusion Detection System is maintained and engineered by Moksh Jain.
-
----
 
 For questions or collaboration, contact me at [mokshjaindev@gmail.com](mailto:mokshjaindev@gmail.com).
 
